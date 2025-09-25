@@ -59,9 +59,9 @@
 ---
 
 ## 🌐 Connect with Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-link)  
-- 🌍 [Portfolio Website](https://yourwebsite.com)  
-- 📧 Email: yourname@gmail.com  
+- 💼 [LinkedIn](https://www.linkedin.com/in/vishalmahato)  
+- 🌍 [Personal Blog Website](https://vishalmahato-jh.github.io/PersonalBlog)  
+- 📧 Email: mahatovishal567@gmail.com  
 
 ---
 
